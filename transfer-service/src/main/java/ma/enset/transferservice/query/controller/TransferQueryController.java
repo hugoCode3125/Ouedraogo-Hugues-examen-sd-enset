@@ -1,4 +1,4 @@
-package ma.enset.transferservice.query.controllers;
+package ma.enset.transferservice.query.controller;
 
 import ma.enset.transferservice.query.dto.TransferResponse;
 import ma.enset.transferservice.query.queries.GetAllTransfersQuery;
